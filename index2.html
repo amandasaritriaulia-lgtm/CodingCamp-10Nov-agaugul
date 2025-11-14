@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>to-do list modern</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container" aria-labelledby="app-title">
+        <h1 id="app-title">to-do list</h1>
+
+        <form id="taskForm" class="input-area" autocomplete="off">
+            <input
+                id="taskInput"
+                name="task"
+                type="text"
+                placeholder="tulis tugas..."
+                aria-label="tulis tugas"
+            />
+            <button type="submit" id="addBtn" aria-label="tambahkan tugas">+</button>
+        </form>
+
+        <ul id="taskList" class="task-list" aria-live="polite"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
